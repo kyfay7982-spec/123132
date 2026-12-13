@@ -1,10 +1,17 @@
 {
   "appId": "com.afterhours.player",
-  "appName": "Afterhours",
+  "appName": "TimePlayer",
   "webDir": "dist",
   "server": {
-    "iosScheme": "capacitor",
-    "androidScheme": "https"
+    "url": "https://timeplayer.onrender.com/",
+    "cleartext": false,
+    "allowNavigation": [
+      "timeplayer.onrender.com",
+      "*.onrender.com",
+      "afterhrs.ru",
+      "*.afterhrs.ru",
+      "kyfay7982-spec.github.io"
+    ]
   },
   "ios": {
     "contentInset": "never",
@@ -14,6 +21,9 @@
     "preferredContentMode": "mobile"
   },
   "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
     "SplashScreen": {
       "launchAutoHide": true,
       "backgroundColor": "#07070b",

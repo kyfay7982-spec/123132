@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/px", "destination": "/api/px" },
+    { "source": "/api/sc/cid", "destination": "/api/sc/cid" },
+    { "source": "/api/(.*)", "destination": "https://afterhrs.ru/api/$1" }
+  ]
+}

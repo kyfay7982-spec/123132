@@ -1,6 +1,6 @@
 {
   "name": "afterhours-mobile",
-  "productName": "Afterhours",
+  "productName": "TimePlayer",
   "version": "1.4.10",
   "description": "Afterhours iOS / Capacitor mobile app",
   "private": true,
